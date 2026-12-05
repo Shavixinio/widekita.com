@@ -5,5 +5,11 @@
 }
 
 img {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  min-width: 100vh;
   height: 100vh;
+  cursor: pointer;
 }
